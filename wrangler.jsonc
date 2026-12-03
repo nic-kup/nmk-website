@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nmk-website",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "nmk.wtf", "custom_domain": true },
+    { "pattern": "www.nmk.wtf", "custom_domain": true }
+  ],
+  // Plain static site: the repo root is served as-is (see .assetsignore).
+  "assets": { "directory": "." }
+}
