@@ -8,5 +8,5 @@
     { "pattern": "www.nmk.wtf", "custom_domain": true }
   ],
   // Plain static site: the repo root is served as-is (see .assetsignore).
-  "assets": { "directory": "." }
+  "assets": { "directory": ".", "not_found_handling": "404-page" }
 }

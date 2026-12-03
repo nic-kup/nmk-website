@@ -1,0 +1,2 @@
+/recap    https://recap.nmk.wtf/    301
+/recap/*  https://recap.nmk.wtf/:splat    301
