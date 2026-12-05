@@ -8,3 +8,4 @@ CNAME
 todo.txt
 node_modules
 .wrangler
+.claude
